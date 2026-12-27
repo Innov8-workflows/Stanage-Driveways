@@ -8,7 +8,7 @@
 !index.html
 !media/
 !media/*.mp4
-!link-card.jpg
+!og-card.jpg
 !media/build/
 !media/build/*.webp
 !media/types/
